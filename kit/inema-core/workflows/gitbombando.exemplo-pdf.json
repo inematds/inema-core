@@ -1,0 +1,18 @@
+{
+  "nome": "gitbombando",
+  "descricao": "ILUSTRATIVO: workflow da seção 8 do PDF. Os motores coletar_github, gerar_avatar, renderizar_video e publicar não vêm neste kit; eles existem nos projetos gitbombando, yt-pub-x3 e inemaccbot.",
+  "autonomia": "AL5",
+  "planejamento": false,
+  "max_tentativas": 2,
+  "tempo_maximo_min": 180,
+  "etapas": [
+    { "tipo": "motor", "nome": "coletar_github" },
+    { "tipo": "agente", "skill": "criar-pauta" },
+    { "tipo": "agente", "skill": "criar-roteiro" },
+    { "tipo": "verificador", "skill": "revisar-conteudo" },
+    { "tipo": "motor", "nome": "gerar_avatar" },
+    { "tipo": "espera", "nome": "aguardar_avatar" },
+    { "tipo": "motor", "nome": "renderizar_video" },
+    { "tipo": "motor", "nome": "publicar" }
+  ]
+}

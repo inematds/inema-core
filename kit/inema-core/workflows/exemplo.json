@@ -1,0 +1,14 @@
+{
+  "nome": "exemplo",
+  "descricao": "Relatório diário de exemplo: coleta dados, a IA resume, outra IA confere, um script publica.",
+  "autonomia": "AL4",
+  "planejamento": false,
+  "max_tentativas": 2,
+  "tempo_maximo_min": 180,
+  "etapas": [
+    { "tipo": "motor", "nome": "coletar" },
+    { "tipo": "agente", "skill": "criar-resumo" },
+    { "tipo": "verificador", "skill": "revisar-conteudo" },
+    { "tipo": "motor", "nome": "publicar" }
+  ]
+}
