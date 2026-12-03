@@ -1,0 +1,6 @@
+__pycache__/
+*.tmp
+kit/inema-core/trabalhos/job-*
+kit/inema-core/fila/job-*
+kit/inema-core/logs/*.log
+kit/inema-core/logs/observador-*
