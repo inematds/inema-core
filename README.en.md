@@ -64,6 +64,26 @@ Read the repository https://github.com/inematds/inema-core (the README, the PLAY
 
 Vigia, Observador, Session Handoff and Sistemas de melhorias don't have a repository under that name; the mapping above was made by us from what each project does.
 
+## What’s in the kit
+
+This kit helps you build a common core for your AI agents, starting with one repeatable workflow, ready-to-use templates, and an example engine you can study. Here’s what you get:
+
+**The main pieces**
+
+- **[Example engine](kit/inema-core/motor.py)**: follows the job recipe step by step, saves where it left off, and lets you know when it needs input from you or the AI.
+- **[Four types of agent](kit/inema-core/agentes)**: tell the AI what to do in each role: plan the job, execute it, verify the result, or propose improvements.
+- **[General rules (in Portuguese)](kit/inema-core/AGENTS.md)**: show every agent the eight steps of a job and the rules to follow, such as skipping work that's already done.
+- **[Limits template (in Portuguese)](kit/inema-core/POLITICA.md)**: sets out what the AI can do on its own, what requires your approval, and what's off-limits. You can adapt it to your needs.
+- **[Two example skills](kit/inema-core/skills)**: teach the AI to summarize data in no more than five lines and to check that summary and give it a pass or fail.
+- **[Two job recipes](kit/inema-core/workflows)**: show how to break a job into steps. One runs with the kit, and the other illustrates a video workflow.
+- **[Two scripts without AI](kit/inema-core/motores)**: create a simple data file and copy the summary into a final file. You can swap them out for your own scripts.
+
+**What else is included**
+
+- **[Playbook (in Portuguese)](PLAYBOOK.md)**: walks you through building the core from an empty folder to your first workflow, with ready-to-use AI prompts and scheduling instructions.
+- **[Engine tests](kit/inema-core/testes/test_motor.py)**: check how the engine behaves in 16 scenarios on a temporary copy, including stopping, resuming, failing a check, and encountering an error, all without AI.
+- **[Original PDF](docs/inema-core-arquitetura.pdf)**: presents the full INEMA Core proposal in 11 pages so you can read it at your own pace or share it with your AI.
+
 ## The process, from start to finish
 
 1. 🧠 **Read and think** — guide + PDF; answer the 7 questions and do the math in the guide's calculator.

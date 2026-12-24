@@ -64,6 +64,26 @@ Lee el repositorio https://github.com/inematds/inema-core (el README, el PLAYBOO
 
 Vigia, Observador, Session Handoff y Sistemas de melhorias no tienen un repositorio con ese nombre; la correspondencia de arriba la hicimos nosotros a partir de lo que hace cada proyecto.
 
+## Qué incluye el kit
+
+Este kit te ayuda a armar tu núcleo común de agentes de IA. Empiezas con un flujo de trabajo que se repite, con plantillas listas para usar y un motor de ejemplo que puedes estudiar. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Motor de ejemplo](kit/inema-core/motor.py)**: sigue la receta del trabajo etapa por etapa, guarda dónde quedó y avisa cuando necesita que intervengas tú o la IA.
+- **[Cuatro tipos de agente](kit/inema-core/agentes)**: le indican a la IA cómo actuar en cada rol: planificar, ejecutar, verificar la entrega o cultivar lo aprendido y proponer mejoras.
+- **[Reglas generales (en portugués)](kit/inema-core/AGENTS.md)**: le muestran a cualquier agente los 8 pasos de un trabajo y las reglas que debe seguir, como evitar repetir lo que ya se hizo.
+- **[Plantilla de límites (en portugués)](kit/inema-core/POLITICA.md)**: define qué puede hacer la IA por su cuenta, qué necesita tu sí y qué queda prohibido. Puedes ajustarla a tu caso.
+- **[Dos skills de ejemplo](kit/inema-core/skills)**: le enseñan a la IA a resumir datos en hasta 5 líneas y a revisar el resumen para marcarlo como aprobado o reprobado.
+- **[Dos recetas de trabajo](kit/inema-core/workflows)**: muestran cómo dividir un trabajo en etapas. Una se ejecuta con el kit y la otra ilustra un flujo de trabajo de video.
+- **[Dos scripts sin IA](kit/inema-core/motores)**: crean un archivo de datos sencillo y copian el resumen en un archivo final. Puedes reemplazarlos por tus propios scripts.
+
+**Qué más incluye**
+
+- **[Playbook (en portugués)](PLAYBOOK.md)**: te guía desde una carpeta vacía hasta el primer flujo de trabajo del núcleo, con pedidos listos para la IA e instrucciones para programar las ejecuciones.
+- **[Pruebas del motor](kit/inema-core/testes/test_motor.py)**: comprueban cómo funciona el motor en 16 situaciones, incluidas las pausas, las reanudaciones, las entregas reprobadas y las fallas. Las pruebas se ejecutan en una copia temporal sin usar IA.
+- **[Documento original en PDF](docs/inema-core-arquitetura.pdf)**: presenta la propuesta completa de INEMA Core en 11 páginas para que la leas con calma o se la pases a tu IA.
+
 ## El proceso, de principio a fin
 
 1. 🧠 **Leer y pensar** — guía + PDF; responder las 7 preguntas y hacer la cuenta en la calculadora de la guía.

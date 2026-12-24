@@ -64,6 +64,26 @@ Leia o repositório https://github.com/inematds/inema-core (o README, o PLAYBOOK
 
 Vigia, Observador, Session Handoff e Sistemas de melhorias não têm repositório com esse nome; a correspondência acima foi feita por nós a partir do que cada projeto faz.
 
+## O que vem no kit
+
+Este kit serve para você montar o seu núcleo comum de agentes de IA, começando por um fluxo que se repete, com modelos prontos e um motor de exemplo para estudar. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Motor de exemplo](kit/inema-core/motor.py)**: segue a receita do trabalho etapa por etapa, salva o ponto em que parou e avisa quando precisa da IA ou de você.
+- **[Quatro perfis de agente](kit/inema-core/agentes)**: dizem à IA como agir em cada papel: planejar, executar, verificar a entrega ou propor melhorias.
+- **[Regras gerais](kit/inema-core/AGENTS.md)**: mostram a qualquer agente os 8 passos de um trabalho e o que respeitar, como não refazer o que já foi feito.
+- **[Modelo de limites](kit/inema-core/POLITICA.md)**: separa o que a IA pode fazer sozinha, o que exige o seu sim e o que nunca pode. Você ajusta ao seu caso.
+- **[Duas skills de exemplo](kit/inema-core/skills)**: ensinam a IA a resumir dados em até 5 linhas e a conferir esse resumo, com aprovado ou reprovado no fim.
+- **[Duas receitas de trabalho](kit/inema-core/workflows)**: mostram como dividir um trabalho em etapas: uma roda com o kit, a outra é só ilustração de um fluxo de vídeo.
+- **[Dois scripts sem IA](kit/inema-core/motores)**: criam um arquivo de dados simples e copiam o resumo para um arquivo final. São exemplos para trocar pelos seus.
+
+**O que vem junto**
+
+- **[Playbook](PLAYBOOK.md)**: ensina a montar o núcleo da pasta vazia ao primeiro fluxo, com pedidos prontos para a IA e agendamento.
+- **[Testes do motor](kit/inema-core/testes/test_motor.py)**: conferem 16 situações do motor numa cópia temporária, como parar, retomar, reprovar e falhar, sem usar IA.
+- **[Documento original em PDF](docs/inema-core-arquitetura.pdf)**: apresenta a proposta completa do INEMA Core em 11 páginas, para ler com calma ou entregar à sua IA.
+
 ## O processo, do início ao fim
 
 1. 🧠 **Ler e pensar** — guia + PDF; responder as 7 perguntas e fazer a conta na calculadora do guia.
