@@ -64,6 +64,13 @@ Lee el repositorio https://github.com/inematds/inema-core (el README, el PLAYBOO
 
 Vigia, Observador, Session Handoff y Sistemas de melhorias no tienen un repositorio con ese nombre; la correspondencia de arriba la hicimos nosotros a partir de lo que hace cada proyecto.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Para las etapas de IA, necesitas tener una suscripción de Claude Code o de Codex: revisa el precio en el sitio oficial. El kit no cobra por uso, pero las etapas de IA gastan el límite de tu plan.
+
+- **🧠 IA:** Mapea tus proyectos, escribe la receta, hace las etapas que piden razonamiento, verifica la entrega y propone mejoras. Todo eso gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** El motor de ejemplo, la cola, las pruebas, el vigía y el reporte de fallas corren en Python y bash en tu computador, sin gastar IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a armar tu núcleo común de agentes de IA. Empiezas con un flujo de trabajo que se repite, con plantillas listas para usar y un motor de ejemplo que puedes estudiar. Para eso, recibes lo siguiente:

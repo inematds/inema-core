@@ -64,6 +64,13 @@ Read the repository https://github.com/inematds/inema-core (the README, the PLAY
 
 Vigia, Observador, Session Handoff and Sistemas de melhorias don't have a repository under that name; the mapping above was made by us from what each project does.
 
+## How much it costs
+
+The guide and the kit are free. For the AI steps, you need a Claude Code or Codex subscription: check the price on the official website. The kit does not charge for use, but the AI steps use up your plan's limit.
+
+- **🧠 AI:** Maps your projects, writes the recipe, does the steps that require reasoning, checks the delivery and proposes improvements. All of this uses up your plan's limit.
+- **⚙️ Software, no AI:** The example engine, the queue, the tests, the watcher and the failure report run in Python and bash on your computer, without using AI.
+
 ## What’s in the kit
 
 This kit helps you build a common core for your AI agents, starting with one repeatable workflow, ready-to-use templates, and an example engine you can study. Here’s what you get:
